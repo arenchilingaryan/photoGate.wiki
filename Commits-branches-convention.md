@@ -8,3 +8,8 @@
 
 ### If you change only 1 file, write commit message like this:
 #### `add css property in User.css`
+
+
+# Examples:
+### Branch - `153_create-landing-styles`
+### Commit - `refactor: sub params to start script in package.json`
